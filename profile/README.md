@@ -1,100 +1,20 @@
-<div align="center">
+# Atheon
 
-# ATHEON LABS
+We build evaluations and training environments for medical AI. We replay clinical cases one record at a time so teams can see what a model knew when it made a decision.
 
-### Advancing the Frontier of Digital Privacy
+## When can a model say an MRI finding has changed?
 
-[![Website](https://img.shields.io/badge/Website-atheon.xyz-1f6feb?style=for-the-badge&logo=internet-explorer&logoColor=white)](https://atheon.xyz/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Atheon_Labs-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/atheon-labs/)
-[![GitHub](https://img.shields.io/badge/GitHub-atheonxyz-0077B5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atheonxyz)
-</div>
+On day four, the report describes a finding. The earlier scan only becomes available on day eight. Two example runs agree on the final answer, but one calls the finding new four days too soon.
 
-<table>
-  <tr>
+- [Try the three-step case](https://atheon.xyz/#clinical-case) and [compare the two runs](https://atheon.xyz/#comparison).
+- [Run the evaluation](https://github.com/atheonxyz/clinical-evals) with Node.js. Export each checkpoint, score your own responses and inspect the first disagreement.
+- [Read how the timeline works](https://atheon.xyz/research/clinical-timeline). The case is synthetic and the two sample runs are scripted.
 
-We're an R&D laboratory pushing the boundaries of frontier cryptographic technologies. Our mission: bridge theoretical innovation and production-ready systems that enable a more private, secure, and trustworthy digital future.
-  </tr>
-</table>
+We also work with hospitals and AI teams to scope linked clinical datasets across specialties, subject to institutional approval.
 
+[Atheon](https://atheon.xyz/) · [LinkedIn](https://www.linkedin.com/company/atheon-labs/) · [X](https://x.com/atheonxyz) · [Contact](mailto:hello@atheon.xyz)
 
-### Problem Space
+## Other projects and earlier research
 
-We're solving critical challenges in:
-
-- ✨ **Verifiable Computation** – Proving correctness without revealing inputs
-- 🔐 **Secure Data Sharing** – Privacy-preserving analytics and collaboration
-- 🛡️ **Privacy-First Identity** – Anonymous yet verifiable systems
-- ⚡ **Scalable Protocols** – Performance without compromising security
-- 🚀 **Production Deployment** – Moving theory into real-world systems
-
-
-## 🚀 What We're Building
-
-<div align="center">
-
-### **Production-Ready Cryptography**
-Moving ZK and MPC from theory to deployable systems
-
-### **Privacy Infrastructure**
-Building blocks for privacy-centric applications
-
-### **Scalable Solutions**
-Optimizing performance without compromising security
-
-### **Open Collaboration**
-Contributing to the broader privacy and cryptography community
-
-</div>
-
-## 💻 Tech Stack
-
-<div align="center">
-
-**Languages & Frameworks**
-
-![Rust](https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-
-**Cryptographic Libraries**
-
-![Halo2](https://img.shields.io/badge/Halo2-Zero_Knowledge-FF6B6B?style=for-the-badge)
-![Circom](https://img.shields.io/badge/Circom-ZK_Circuits-4ECDC4?style=for-the-badge)
-![Plonk](https://img.shields.io/badge/PLONK-Proving_System-45B7D1?style=for-the-badge)
-![MPC](https://img.shields.io/badge/MPC-Secure_Computation-95E1D3?style=for-the-badge)
-
-**Proof Systems & Protocols**
-
-```
-ZK-SNARKs | ZK-STARKs | Folding Schemes | IPA | FHE | Garbled Circuits
-```
-</div>
-
-## 🤝 Collaborate With Us
-
-We believe in the power of open-source research and collaborative cryptography development.
-
-**Interested in:**
-- 🔬 Contributing to frontier crypto research
-- 💡 Collaborating on privacy-preserving systems
-- 📖 Sharing knowledge and best practices
-- 🌍 Building the privacy infrastructure of tomorrow
-
-👉 **Reach out:** [atheon.xyz](https://atheon.xyz/) | [LinkedIn](https://www.linkedin.com/company/atheon-labs/)
-
-## 📖 Our Current Endeavours
-
-We are actively researching and innovating in these spaces:
-
-- 🔐 **Zero-Knowledge Cryptography** – Proofs and verification
-- 🔗 **Multi-Party Computation** – Secure collaborative computation
-- 🛡️ **Privacy-Enhancing Technologies** – Data protection mechanisms
-- ⚙️ **Cryptographic Engineering** – Implementation & optimization
-- 📊 **Scalability Solutions** – Performance in production systems
-
-<div align="center">
-
-**Made with 🔐 by [Atheon Labs](https://atheon.xyz/)**
-
-</div>
+- [Trinity](https://usetrinity.ai/) has its own [capture plugins](https://github.com/atheonxyz/trinity-capture) and [desktop releases](https://github.com/atheonxyz/trinity-desktop-releases).
+- Our [research archive](https://atheon.xyz/blogs/) preserves earlier work in cryptography. The [Verity repository](https://github.com/atheonxyz/verity) and [SDK examples](https://github.com/atheonxyz/sdk-examples) remain available.
