@@ -14,7 +14,6 @@ We also work with hospitals and AI teams to scope linked clinical datasets acros
 
 [Atheon](https://atheon.xyz/) · [LinkedIn](https://www.linkedin.com/company/atheon-labs/) · [X](https://x.com/atheonxyz) · [Contact](mailto:hello@atheon.xyz)
 
-## Other projects and earlier research
+## Earlier research
 
-- [Trinity](https://usetrinity.ai/) has its own [capture plugins](https://github.com/atheonxyz/trinity-capture) and [desktop releases](https://github.com/atheonxyz/trinity-desktop-releases).
-- Our [research archive](https://atheon.xyz/blogs/) preserves earlier work in cryptography. The [Verity repository](https://github.com/atheonxyz/verity) and [SDK examples](https://github.com/atheonxyz/sdk-examples) remain available.
+Our [research archive](https://atheon.xyz/blogs/) preserves earlier work in cryptography. The [Verity repository](https://github.com/atheonxyz/verity) and [SDK examples](https://github.com/atheonxyz/sdk-examples) remain available.
