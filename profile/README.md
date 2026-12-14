@@ -6,9 +6,9 @@ We build evaluations and training environments for medical AI. We replay clinica
 
 On day four, the report describes a finding. The earlier scan only becomes available on day eight. Two example runs agree on the final answer, but one calls the finding new four days too soon.
 
-- [Try the three-step case](https://atheon.xyz/#clinical-case) and [compare the two runs](https://atheon.xyz/#comparison).
+- [Try the three-step case](https://atheon.xyz/case) and [compare the two runs](https://atheon.xyz/#comparison).
 - [Run the evaluation](https://github.com/atheonxyz/clinical-evals) with Node.js. Export each checkpoint, score your own responses and inspect the first disagreement.
-- [Read how the timeline works](https://atheon.xyz/research/clinical-timeline). The case is synthetic and the two sample runs are scripted.
+- [Read how the timeline works](https://atheon.xyz/research/clinical-timeline). We wrote the example case and both scripted runs to demonstrate how scoring works.
 
 We also work with hospitals and AI teams to scope linked clinical datasets across specialties, subject to institutional approval.
 
